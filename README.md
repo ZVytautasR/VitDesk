@@ -15,6 +15,7 @@
 
 <br/><br/>
 
+<!-- comments -->
 <a href="https://github.com/ZVytautasR/VitDesk/discussions/2"><img src="https://img.shields.io/badge/Комментарии%20Windows-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Windows" height="40"/></a>
 &nbsp;&nbsp;
 <a href="https://github.com/ZVytautasR/VitDesk/discussions/3"><img src="https://img.shields.io/badge/Комментарии%20Mac-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Mac" height="40"/></a>
@@ -24,6 +25,7 @@
 <br/>
 
 <sub>Замечание или пожелание по своей платформе. Чтобы написать, нужен вход в GitHub.</sub>
+<!-- /comments -->
 
 <br/><br/>
 
