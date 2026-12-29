@@ -15,18 +15,6 @@
 
 <br/><br/>
 
-<!-- comments -->
-<a href="https://github.com/ZVytautasR/VitDesk/discussions/2"><img src="https://img.shields.io/badge/Комментарии%20Windows-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Windows" height="40"/></a>
-&nbsp;&nbsp;
-<a href="https://github.com/ZVytautasR/VitDesk/discussions/3"><img src="https://img.shields.io/badge/Комментарии%20Mac-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Mac" height="40"/></a>
-&nbsp;&nbsp;
-<a href="https://github.com/ZVytautasR/VitDesk/discussions/4"><img src="https://img.shields.io/badge/Комментарии%20Android-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Android" height="40"/></a>
-
-<br/>
-
-<sub>Замечание или пожелание по своей платформе. Чтобы написать, нужен вход в GitHub.</sub>
-<!-- /comments -->
-
 <br/><br/>
 
 <img src="https://img.shields.io/badge/версия-2026.12.29.1514-2563EB?style=flat-square&labelColor=0C1E43" alt="Версия"/>
