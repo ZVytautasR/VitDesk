@@ -9,9 +9,6 @@
 &nbsp;&nbsp;
 <a href="https://github.com/ZVytautasR/VitDesk/releases/download/mac-2026.12.29.1405/vitdesk-mac.pkg"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20MAC-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=apple&logoColor=white" alt="Скачать VitDesk для Mac" height="54"/></a>
 <img src="https://img.shields.io/github/downloads/ZVytautasR/VitDesk/vitdesk-mac.pkg?label=%20&style=for-the-badge&labelColor=16305F&color=16305F&displayAssetName=false&v=2" alt="Скачиваний Mac" height="54"/>
-&nbsp;&nbsp;
-<a href="https://github.com/ZVytautasR/VitDesk/releases/download/apk-2026.11.19.1617/VitDesk.apk"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20ANDROID-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=android&logoColor=white" alt="Скачать VitDesk для Android" height="54"/></a>
-<img src="https://img.shields.io/github/downloads/ZVytautasR/VitDesk/VitDesk.apk?label=%20&style=for-the-badge&labelColor=16305F&color=16305F&displayAssetName=false&v=2" alt="Скачиваний Android" height="54"/>
 
 <br/><br/>
 
@@ -19,8 +16,6 @@
 <a href="https://github.com/ZVytautasR/VitDesk/discussions/2"><img src="https://img.shields.io/badge/Комментарии%20Windows-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Windows" height="40"/></a>
 &nbsp;&nbsp;
 <a href="https://github.com/ZVytautasR/VitDesk/discussions/3"><img src="https://img.shields.io/badge/Комментарии%20Mac-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Mac" height="40"/></a>
-&nbsp;&nbsp;
-<a href="https://github.com/ZVytautasR/VitDesk/discussions/4"><img src="https://img.shields.io/badge/Комментарии%20Android-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Android" height="40"/></a>
 
 <br/>
 
@@ -32,7 +27,6 @@
 <img src="https://img.shields.io/badge/версия-2026.12.29.1514-2563EB?style=flat-square&labelColor=0C1E43" alt="Версия"/>
 <img src="https://img.shields.io/badge/Windows%2010%20·%2011-1B3F96?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgNS40IDEwLjYgNC4zdjcuM0gzVjUuNHptOC42LTEuM0wyMSAyLjh2OC44aC05LjRWNC4xek0zIDEyLjdoNy42djcuMkwzIDE4Ljd2LTZ6bTguNiAwSDIxdjguNmwtOS40LTEuNHYtNy4yeiIvPjwvc3ZnPg%3D%3D&logoColor=white&labelColor=0C1E43" alt="Windows"/>
 <img src="https://img.shields.io/badge/macOS-1B3F96?style=flat-square&logo=apple&logoColor=white&labelColor=0C1E43" alt="macOS"/>
-<img src="https://img.shields.io/badge/Android-1B3F96?style=flat-square&logo=android&logoColor=white&labelColor=0C1E43" alt="Android"/>
 <img src="https://img.shields.io/badge/шифрование-сквозное-1E40AF?style=flat-square&labelColor=0C1E43" alt="Сквозное шифрование"/>
 <img src="https://img.shields.io/badge/цена-бесплатно-0E7490?style=flat-square&labelColor=0C1E43" alt="Бесплатно"/>
 
@@ -94,7 +88,7 @@
 
 ## Установка
 
-<img src="assets/install_android.png" alt="1. Скачайте VitDesk.exe. 2. Пройдите установку. 3. Сообщите свой ID. Mac: скачайте vitdesk-mac.pkg; если Mac предупредит, правый клик и Открыть. Android: скачайте VitDesk.apk и разрешите установку." width="100%"/>
+<img src="assets/install.png" alt="1. Скачайте VitDesk.exe. 2. Пройдите установку. 3. Сообщите свой ID. Mac: скачайте vitdesk-mac.pkg; если Mac предупредит, правый клик и Открыть." width="100%"/>
 
 <br/>
 
@@ -110,7 +104,7 @@
 
 ## Кому подходит
 
-<img src="assets/audience_android.png" alt="Помощь близким и коллегам · Техподдержка и IT-администрирование · Доступ к своему ПК · Круглосуточный доступ · Управление с Android" width="100%"/>
+<img src="assets/audience.png" alt="Помощь близким и коллегам · Техподдержка и IT-администрирование · Доступ к своему ПК · Круглосуточный доступ" width="100%"/>
 
 <br/>
 
