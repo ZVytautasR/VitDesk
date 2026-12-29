@@ -9,6 +9,7 @@
 &nbsp;&nbsp;
 <a href="https://github.com/ZVytautasR/VitDesk/releases/download/mac-2026.12.29.1405/vitdesk-mac.pkg"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20MAC-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=apple&logoColor=white" alt="Скачать VitDesk для Mac" height="54"/></a>
 <img src="https://img.shields.io/github/downloads/ZVytautasR/VitDesk/vitdesk-mac.pkg?label=%20&style=for-the-badge&labelColor=16305F&color=16305F&displayAssetName=false&v=2" alt="Скачиваний Mac" height="54"/>
+&nbsp;&nbsp;
 
 <br/><br/>
 
@@ -16,6 +17,7 @@
 <a href="https://github.com/ZVytautasR/VitDesk/discussions/2"><img src="https://img.shields.io/badge/Комментарии%20Windows-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Windows" height="40"/></a>
 &nbsp;&nbsp;
 <a href="https://github.com/ZVytautasR/VitDesk/discussions/3"><img src="https://img.shields.io/badge/Комментарии%20Mac-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Mac" height="40"/></a>
+&nbsp;&nbsp;
 
 <br/>
 
@@ -24,9 +26,11 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/версия-2026.12.29.1514-2563EB?style=flat-square&labelColor=0C1E43" alt="Версия"/>
+<img src="https://img.shields.io/badge/версия-2026.12.29.2114-2563EB?style=flat-square&labelColor=0C1E43" alt="Версия"/>
 <img src="https://img.shields.io/badge/Windows%2010%20·%2011-1B3F96?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgNS40IDEwLjYgNC4zdjcuM0gzVjUuNHptOC42LTEuM0wyMSAyLjh2OC44aC05LjRWNC4xek0zIDEyLjdoNy42djcuMkwzIDE4Ljd2LTZ6bTguNiAwSDIxdjguNmwtOS40LTEuNHYtNy4yeiIvPjwvc3ZnPg%3D%3D&logoColor=white&labelColor=0C1E43" alt="Windows"/>
+
 <img src="https://img.shields.io/badge/macOS-1B3F96?style=flat-square&logo=apple&logoColor=white&labelColor=0C1E43" alt="macOS"/>
+
 <img src="https://img.shields.io/badge/шифрование-сквозное-1E40AF?style=flat-square&labelColor=0C1E43" alt="Сквозное шифрование"/>
 <img src="https://img.shields.io/badge/цена-бесплатно-0E7490?style=flat-square&labelColor=0C1E43" alt="Бесплатно"/>
 
@@ -57,6 +61,8 @@
 
 <br/>
 
+<img src="assets/blocks/stats.png" width="100%" alt="Состояние машины: процессор, память, температуры и здоровье дисков — не открывая сеанс. SMART читается напрямую с диска, видна схема питания и батарея."/>
+
 </div>
 
 <br/>
@@ -71,7 +77,12 @@
 <img src="assets/cards/key.png" width="31%" alt="Двухфакторный вход — коды TOTP и хранилище паролей"/>
 <img src="assets/cards/files.png" width="31%" alt="Файловый менеджер — двухпанельный обмен файлами"/>
 <img src="assets/cards/clip.png" width="31%" alt="Общий буфер обмена — копируете здесь, вставляете там"/>
+<img src="assets/cards/print.png" width="31%" alt="Удалённая печать — с удалённого компьютера на ваш принтер"/>
+<img src="assets/cards/usb.png" width="31%" alt="USB по сети — проброс устройств на удалённую машину"/>
+<img src="assets/cards/rec.png" width="31%" alt="Запись сеансов — для отчётов и обучения"/>
 <img src="assets/cards/book.png" width="31%" alt="Адресная книга — группы, карточки, облачная синхронизация"/>
+<img src="assets/cards/wol.png" width="31%" alt="Wake-on-LAN — разбудить спящий компьютер одним нажатием"/>
+<img src="assets/cards/diag.png" width="31%" alt="Диагностика — сеть, скорость канала, состояние дисков"/>
 
 </div>
 
