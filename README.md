@@ -36,6 +36,10 @@
 <img src="https://img.shields.io/badge/шифрование-сквозное-1E40AF?style=flat-square&labelColor=0C1E43" alt="Сквозное шифрование"/>
 <img src="https://img.shields.io/badge/цена-бесплатно-0E7490?style=flat-square&labelColor=0C1E43" alt="Бесплатно"/>
 
+<br/><br/>
+
+<sub>Поддержать проект · Банк: Альфа-Банк · Номер карты: 2200 1509 9837 7672</sub>
+
 </div>
 
 <br/>
