@@ -14,9 +14,9 @@
 
 <br/>
 
-<img src="https://img.shields.io/github/downloads/ZVytautasR/VitDesk/VitDesk.exe?label=Windows&style=flat-square&labelColor=0C1E43&color=2563EB" alt="Скачиваний Windows"/>
-<img src="https://img.shields.io/github/downloads/ZVytautasR/VitDesk/vitdesk-mac.pkg?label=Mac&style=flat-square&labelColor=0C1E43&color=2563EB" alt="Скачиваний Mac"/>
-<img src="https://img.shields.io/github/downloads/ZVytautasR/VitDesk/VitDesk.apk?label=Android&style=flat-square&labelColor=0C1E43&color=2563EB" alt="Скачиваний Android"/>
+<img src="https://img.shields.io/github/downloads/ZVytautasR/VitDesk/VitDesk.exe?label=Windows&style=flat-square&labelColor=0C1E43&color=2563EB&displayAssetName=false" alt="Скачиваний Windows"/>
+<img src="https://img.shields.io/github/downloads/ZVytautasR/VitDesk/vitdesk-mac.pkg?label=Mac&style=flat-square&labelColor=0C1E43&color=2563EB&displayAssetName=false" alt="Скачиваний Mac"/>
+<img src="https://img.shields.io/github/downloads/ZVytautasR/VitDesk/VitDesk.apk?label=Android&style=flat-square&labelColor=0C1E43&color=2563EB&displayAssetName=false" alt="Скачиваний Android"/>
 
 <br/><br/>
 
