@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<a href="Thanks.md"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20WINDOWS-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=windows&logoColor=white" alt="Скачать VitDesk" height="54"/></a>
+<a href="Thanks.md"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20WINDOWS-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgNS40IDEwLjYgNC4zdjcuM0gzVjUuNHptOC42LTEuM0wyMSAyLjh2OC44aC05LjRWNC4xek0zIDEyLjdoNy42djcuMkwzIDE4Ljd2LTZ6bTguNiAwSDIxdjguNmwtOS40LTEuNHYtNy4yeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Скачать VitDesk" height="54"/></a>
 &nbsp;&nbsp;
 <a href="https://github.com/ZVytautasR/VitDesk/raw/main/vitdesk-mac.pkg"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20MAC-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=apple&logoColor=white" alt="Скачать VitDesk для Mac" height="54"/></a>
 &nbsp;&nbsp;
@@ -13,7 +13,7 @@
 <br/><br/>
 
 <img src="https://img.shields.io/badge/версия-2026.12.29.0956-2563EB?style=flat-square&labelColor=0C1E43" alt="Версия"/>
-<img src="https://img.shields.io/badge/Windows%2010%20·%2011-1B3F96?style=flat-square&logo=windows&logoColor=white&labelColor=0C1E43" alt="Windows"/>
+<img src="https://img.shields.io/badge/Windows%2010%20·%2011-1B3F96?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgNS40IDEwLjYgNC4zdjcuM0gzVjUuNHptOC42LTEuM0wyMSAyLjh2OC44aC05LjRWNC4xek0zIDEyLjdoNy42djcuMkwzIDE4Ljd2LTZ6bTguNiAwSDIxdjguNmwtOS40LTEuNHYtNy4yeiIvPjwvc3ZnPg%3D%3D&logoColor=white&labelColor=0C1E43" alt="Windows"/>
 <img src="https://img.shields.io/badge/macOS-1B3F96?style=flat-square&logo=apple&logoColor=white&labelColor=0C1E43" alt="macOS"/>
 <img src="https://img.shields.io/badge/шифрование-сквозное-1E40AF?style=flat-square&labelColor=0C1E43" alt="Сквозное шифрование"/>
 <img src="https://img.shields.io/badge/цена-бесплатно-0E7490?style=flat-square&labelColor=0C1E43" alt="Бесплатно"/>
