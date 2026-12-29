@@ -6,12 +6,15 @@
 
 <a href="Thanks.md"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20WINDOWS-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=windows&logoColor=white" alt="Скачать VitDesk" height="54"/></a>
 &nbsp;&nbsp;
+<a href="https://github.com/ZVytautasR/VitDesk/raw/main/vitdesk-mac.pkg"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20MAC-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=apple&logoColor=white" alt="Скачать VitDesk для Mac" height="54"/></a>
+&nbsp;&nbsp;
 <a href="https://github.com/ZVytautasR/VitDesk/releases"><img src="https://img.shields.io/badge/Все%20версии-16305F?style=for-the-badge&labelColor=0C1E43" alt="Все версии" height="54"/></a>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/версия-2026.12.28.1143-2563EB?style=flat-square&labelColor=0C1E43" alt="Версия"/>
 <img src="https://img.shields.io/badge/Windows%2010%20·%2011-1B3F96?style=flat-square&logo=windows&logoColor=white&labelColor=0C1E43" alt="Windows"/>
+<img src="https://img.shields.io/badge/macOS-1B3F96?style=flat-square&logo=apple&logoColor=white&labelColor=0C1E43" alt="macOS"/>
 <img src="https://img.shields.io/badge/шифрование-сквозное-1E40AF?style=flat-square&labelColor=0C1E43" alt="Сквозное шифрование"/>
 <img src="https://img.shields.io/badge/цена-бесплатно-0E7490?style=flat-square&labelColor=0C1E43" alt="Бесплатно"/>
 
@@ -72,6 +75,7 @@
 1. Нажмите **«Скачать для Windows»** — начнётся загрузка `VitDesk.exe`.
 2. Запустите файл и следуйте шагам мастера установки.
 3. Программа сразу покажет ваш **ID** — его и сообщают тому, кто подключается.
+4. Для Mac нажмите **«Скачать для Mac»**, откройте `vitdesk-mac.pkg` и пройдите установку. VitDesk появится в папке **Программы**. Если Mac предупредит, что файл скачан из интернета, нажмите правой кнопкой по установщику и выберите **Открыть**. С Mac можно подключаться к компьютерам Windows.
 
 <br/>
 
