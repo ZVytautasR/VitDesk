@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/версия-2026.12.28.1143-2563EB?style=flat-square&labelColor=0C1E43" alt="Версия"/>
+<img src="https://img.shields.io/badge/версия-2026.12.29.0956-2563EB?style=flat-square&labelColor=0C1E43" alt="Версия"/>
 <img src="https://img.shields.io/badge/Windows%2010%20·%2011-1B3F96?style=flat-square&logo=windows&logoColor=white&labelColor=0C1E43" alt="Windows"/>
 <img src="https://img.shields.io/badge/macOS-1B3F96?style=flat-square&logo=apple&logoColor=white&labelColor=0C1E43" alt="macOS"/>
 <img src="https://img.shields.io/badge/шифрование-сквозное-1E40AF?style=flat-square&labelColor=0C1E43" alt="Сквозное шифрование"/>
