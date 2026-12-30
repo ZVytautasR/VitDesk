@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/ZVytautasR/VitDesk/releases/download/win-2026.12.29.2132/VitDesk.exe" download><img src="https://img.shields.io/badge/Нажмите,%20если%20загрузка%20не%20началась-4E95F5?style=for-the-badge&labelColor=1B3F96" alt="Скачать VitDesk" height="54"/></a>
+<a href="https://github.com/ZVytautasR/VitDesk/releases/download/win-2026.12.30.1159/VitDesk.exe" download><img src="https://img.shields.io/badge/Нажмите,%20если%20загрузка%20не%20началась-4E95F5?style=for-the-badge&labelColor=1B3F96" alt="Скачать VitDesk" height="54"/></a>
 
 <br/><br/>
 
@@ -21,4 +21,4 @@
 </div>
 
 <!-- Этот код перенаправит пользователя на скачивание файла -->
-<meta http-equiv="refresh" content="0; url=https://github.com/ZVytautasR/VitDesk/releases/download/win-2026.12.29.2132/VitDesk.exe">
+<meta http-equiv="refresh" content="0; url=https://github.com/ZVytautasR/VitDesk/releases/download/win-2026.12.30.1159/VitDesk.exe">
