@@ -9,6 +9,8 @@
 <a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/vitdesk-mac.pkg"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20MAC-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=apple&logoColor=white" alt="Скачать VitDesk для Mac" height="54"/></a>
 &nbsp;&nbsp;
 <a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/VitDesk.apk"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20ANDROID-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=android&logoColor=white" alt="Скачать VitDesk для Android" height="54"/></a>
+<br/>
+<a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/vitdesk-iphone-unsigned.ipa"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20IPHONE-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=apple&logoColor=white" alt="Скачать VitDesk для iPhone" height="54"/></a>
 
 <br/><br/>
 
@@ -17,6 +19,9 @@
 &nbsp;&nbsp;
 <a href="https://github.com/ZVytautasR/VitDesk/discussions/3"><img src="https://img.shields.io/badge/Комментарии%20Mac-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Mac" height="40"/></a>
 &nbsp;&nbsp;
+<a href="https://github.com/ZVytautasR/VitDesk/discussions/5"><img src="https://img.shields.io/badge/Комментарии%20Android-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Android" height="40"/></a>
+&nbsp;&nbsp;
+<a href="https://github.com/ZVytautasR/VitDesk/discussions/6"><img src="https://img.shields.io/badge/Комментарии%20iPhone-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии iPhone" height="40"/></a>
 
 <br/>
 
@@ -31,6 +36,7 @@
 <img src="https://img.shields.io/badge/macOS-1B3F96?style=flat-square&logo=apple&logoColor=white&labelColor=0C1E43" alt="macOS"/>
 
 <img src="https://img.shields.io/badge/Android-4E95F5?style=flat-square&logo=android&logoColor=white&labelColor=0C1E43" alt="Android"/>
+<img src="https://img.shields.io/badge/iPhone-1B3F96?style=flat-square&logo=apple&logoColor=white&labelColor=0C1E43" alt="iPhone"/>
 <img src="https://img.shields.io/badge/шифрование-сквозное-1E40AF?style=flat-square&labelColor=0C1E43" alt="Сквозное шифрование"/>
 <img src="https://img.shields.io/badge/цена-бесплатно-0E7490?style=flat-square&labelColor=0C1E43" alt="Бесплатно"/>
 
@@ -101,6 +107,7 @@
 
 <img src="assets/install_android.png" alt="1. Скачайте VitDesk.exe. 2. Пройдите установку. 3. Сообщите свой ID. Mac: скачайте vitdesk-mac.pkg; если Mac предупредит, правый клик и Открыть. Android: скачайте VitDesk.apk и разрешите установку." width="100%"/>
 
+<p align="center"><sub>iPhone: скачайте IPA и поставьте его через Sideloadly. Поставьте Sideloadly и iTunes/iCloud с сайта Apple, войдите своим Apple ID, включите на iPhone режим разработчика и подтвердите доверие профилю. Раз в 7 дней подпишите приложение заново.</sub></p>
 <br/>
 
 ## Поддержать проект
