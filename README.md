@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Логотип VitDesk" width="112"/>
+<img src="http://vitdesk.ru/assets/logo.png" alt="Логотип VitDesk" width="112"/>
 
 # VitDesk
 
@@ -24,8 +24,6 @@
 ---
 
 ## Поддержать проект
-
-<img src="assets/support.png?v=2" alt="Поддержать проект: Витаутас Жаситис, Банк Альфа-Банк, номер карты 2200 1509 9837 7672" width="100%"/>
 
 - ФИО: Витаутас Жаситис
 - Банк: Альфа-Банк
