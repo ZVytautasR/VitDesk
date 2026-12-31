@@ -4,27 +4,14 @@
 
 <br/><br/>
 
-<a href="Thanks.md"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20WINDOWS-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgNS40IDEwLjYgNC4zdjcuM0gzVjUuNHptOC42LTEuM0wyMSAyLjh2OC44aC05LjRWNC4xek0zIDEyLjdoNy42djcuMkwzIDE4Ljd2LTZ6bTguNiAwSDIxdjguNmwtOS40LTEuNHYtNy4yeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Скачать VitDesk" height="54"/></a>
-&nbsp;&nbsp;
-<a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/vitdesk-mac.pkg"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20MAC-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=apple&logoColor=white" alt="Скачать VitDesk для Mac" height="54"/></a>
-&nbsp;&nbsp;
-<a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/VitDesk.apk"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20ANDROID-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=android&logoColor=white" alt="Скачать VitDesk для Android" height="54"/></a>
-<br/>
-<a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/vitdesk-iphone-unsigned.ipa"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20IPHONE-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=apple&logoColor=white" alt="Скачать VitDesk для iPhone" height="54"/></a>
-
-<br/><br/>
+<table align="center">
+<tr><td align="center"><a href="Thanks.md"><img src="assets/button-download-windows.svg" alt="Скачать VitDesk" width="320" height="40"/></a></td><!-- comments --><td align="center"><a href="https://github.com/ZVytautasR/VitDesk/discussions/2"><img src="assets/button-comments-windows.svg" alt="Комментарии Windows" width="320" height="40"/></a></td><!-- /comments --></tr>
+<tr><td align="center"><a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/vitdesk-mac.pkg"><img src="assets/button-download-mac.svg" alt="Скачать VitDesk для Mac" width="320" height="40"/></a></td><!-- comments --><td align="center"><a href="https://github.com/ZVytautasR/VitDesk/discussions/3"><img src="assets/button-comments-mac.svg" alt="Комментарии Mac" width="320" height="40"/></a></td><!-- /comments --></tr>
+<tr><td align="center"><a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/VitDesk.apk"><img src="assets/button-download-android.svg" alt="Скачать VitDesk для Android" width="320" height="40"/></a></td><!-- comments --><td align="center"><a href="https://github.com/ZVytautasR/VitDesk/discussions/5"><img src="assets/button-comments-android.svg" alt="Комментарии Android" width="320" height="40"/></a></td><!-- /comments --></tr>
+<tr><td align="center"><a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/vitdesk-iphone-unsigned.ipa"><img src="assets/button-download-iphone.svg" alt="Скачать VitDesk для iPhone" width="320" height="40"/></a></td><!-- comments --><td align="center"><a href="https://github.com/ZVytautasR/VitDesk/discussions/6"><img src="assets/button-comments-iphone.svg" alt="Комментарии iPhone" width="320" height="40"/></a></td><!-- /comments --></tr>
+</table>
 
 <!-- comments -->
-<a href="https://github.com/ZVytautasR/VitDesk/discussions/2"><img src="https://img.shields.io/badge/Комментарии%20Windows-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Windows" height="40"/></a>
-&nbsp;&nbsp;
-<a href="https://github.com/ZVytautasR/VitDesk/discussions/3"><img src="https://img.shields.io/badge/Комментарии%20Mac-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Mac" height="40"/></a>
-&nbsp;&nbsp;
-<a href="https://github.com/ZVytautasR/VitDesk/discussions/5"><img src="https://img.shields.io/badge/Комментарии%20Android-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии Android" height="40"/></a>
-&nbsp;&nbsp;
-<a href="https://github.com/ZVytautasR/VitDesk/discussions/6"><img src="https://img.shields.io/badge/Комментарии%20iPhone-16305F?style=for-the-badge&labelColor=0C1E43" alt="Комментарии iPhone" height="40"/></a>
-
-<br/>
-
 <sub>Замечание или пожелание по своей платформе. Чтобы написать, нужен вход в GitHub.</sub>
 <!-- /comments -->
 
