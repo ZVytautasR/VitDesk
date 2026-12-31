@@ -7,8 +7,8 @@
 <table align="center">
 <tr><td align="center"><a href="Thanks.md"><img src="assets/button-download-windows.svg" alt="Скачать VitDesk" width="320" height="40"/></a></td><!-- comments --><td align="center"><a href="https://github.com/ZVytautasR/VitDesk/discussions/2"><img src="assets/button-comments-windows.svg" alt="Комментарии Windows" width="320" height="40"/></a></td><!-- /comments --></tr>
 <tr><td align="center"><a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/vitdesk-mac.pkg"><img src="assets/button-download-mac.svg" alt="Скачать VitDesk для Mac" width="320" height="40"/></a></td><!-- comments --><td align="center"><a href="https://github.com/ZVytautasR/VitDesk/discussions/3"><img src="assets/button-comments-mac.svg" alt="Комментарии Mac" width="320" height="40"/></a></td><!-- /comments --></tr>
-<tr><td align="center"><a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/VitDesk.apk"><img src="assets/button-download-android.svg" alt="Скачать VitDesk для Android" width="320" height="40"/></a></td><!-- comments --><td align="center"><a href="https://github.com/ZVytautasR/VitDesk/discussions/5"><img src="assets/button-comments-android.svg" alt="Комментарии Android" width="320" height="40"/></a></td><!-- /comments --></tr>
 <tr><td align="center"><a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/vitdesk-iphone-unsigned.ipa"><img src="assets/button-download-iphone.svg" alt="Скачать VitDesk для iPhone" width="320" height="40"/></a></td><!-- comments --><td align="center"><a href="https://github.com/ZVytautasR/VitDesk/discussions/6"><img src="assets/button-comments-iphone.svg" alt="Комментарии iPhone" width="320" height="40"/></a></td><!-- /comments --></tr>
+<tr><td align="center"><a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/VitDesk.apk"><img src="assets/button-download-android.svg" alt="Скачать VitDesk для Android" width="320" height="40"/></a></td><!-- comments --><td align="center"><a href="https://github.com/ZVytautasR/VitDesk/discussions/5"><img src="assets/button-comments-android.svg" alt="Комментарии Android" width="320" height="40"/></a></td><!-- /comments --></tr>
 </table>
 
 <!-- comments -->
@@ -22,9 +22,8 @@
 
 <img src="https://img.shields.io/badge/macOS-1B3F96?style=flat-square&logo=apple&logoColor=white&labelColor=0C1E43" alt="macOS"/>
 
-<img src="https://img.shields.io/badge/Android-4E95F5?style=flat-square&logo=android&logoColor=white&labelColor=0C1E43" alt="Android"/>
 <img src="https://img.shields.io/badge/iPhone-1B3F96?style=flat-square&logo=apple&logoColor=white&labelColor=0C1E43" alt="iPhone"/>
-<img src="https://img.shields.io/badge/шифрование-сквозное-1E40AF?style=flat-square&labelColor=0C1E43" alt="Сквозное шифрование"/>
+<img src="https://img.shields.io/badge/Android-4E95F5?style=flat-square&logo=android&logoColor=white&labelColor=0C1E43" alt="Android"/><img src="https://img.shields.io/badge/шифрование-сквозное-1E40AF?style=flat-square&labelColor=0C1E43" alt="Сквозное шифрование"/>
 <img src="https://img.shields.io/badge/цена-бесплатно-0E7490?style=flat-square&labelColor=0C1E43" alt="Бесплатно"/>
 
 <br/><br/>
