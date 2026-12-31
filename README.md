@@ -5,10 +5,8 @@
 <br/><br/>
 
 <a href="Thanks.md"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20WINDOWS-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgNS40IDEwLjYgNC4zdjcuM0gzVjUuNHptOC42LTEuM0wyMSAyLjh2OC44aC05LjRWNC4xek0zIDEyLjdoNy42djcuMkwzIDE4Ljd2LTZ6bTguNiAwSDIxdjguNmwtOS40LTEuNHYtNy4yeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Скачать VitDesk" height="54"/></a>
-<img src="https://img.shields.io/github/downloads/ZVytautasR/VitDesk/VitDesk.exe?label=%20&style=for-the-badge&labelColor=16305F&color=16305F&displayAssetName=false&v=2" alt="Скачиваний Windows" height="54"/>
 &nbsp;&nbsp;
-<a href="https://github.com/ZVytautasR/VitDesk/releases/download/mac-2026.12.29.1405/vitdesk-mac.pkg"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20MAC-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=apple&logoColor=white" alt="Скачать VitDesk для Mac" height="54"/></a>
-<img src="https://img.shields.io/github/downloads/ZVytautasR/VitDesk/vitdesk-mac.pkg?label=%20&style=for-the-badge&labelColor=16305F&color=16305F&displayAssetName=false&v=2" alt="Скачиваний Mac" height="54"/>
+<a href="https://raw.githubusercontent.com/ZVytautasR/VitDesk/main/vitdesk-mac.pkg"><img src="https://img.shields.io/badge/СКАЧАТЬ%20ДЛЯ%20MAC-4E95F5?style=for-the-badge&labelColor=1B3F96&logo=apple&logoColor=white" alt="Скачать VitDesk для Mac" height="54"/></a>
 &nbsp;&nbsp;
 
 <br/><br/>
